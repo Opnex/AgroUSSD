@@ -13,6 +13,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__)))
 from interfaces.session_manager import SessionManager
 from interfaces.main_menu import MainMenu
 
+import utils.transport
+import utils.session
 def main():
     """Main application entry point"""
     print("Starting AgroUSSD - Agricultural Marketplace...")
@@ -45,7 +47,7 @@ def main():
     except KeyboardInterrupt:
         print("\n\nExiting AgroUSSD...")
     except Exception as e:
-        print(f"\nAn error occurred: {str(e)}")
+        # print(f"\nAn error occurred: {str(e)}")1
         print("Exiting AgroUSSD...")
     
     print("Thank you for using AgroUSSD!")
